@@ -1,0 +1,19 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+SYMBOLGEN:  Macro variable PATH_FOUND resolves to 1
+SYMBOLGEN:  Macro variable BIG_ZIP_FOUND resolves to 
+SYMBOLGEN:  Macro variable BIG_ZIP_FOUND resolves to 1
+SYMBOLGEN:  Macro variable BIG_ZIP_FOUND resolves to 1
+SYMBOLGEN:  Macro variable BIG_ZIP_FOUND resolves to 1
+SYMBOLGEN:  Macro variable CRE8DATA_READY resolves to 0
+SYMBOLGEN:  Macro variable PATH resolves to 
+SYMBOLGEN:  Macro variable CRE8DATA_READY resolves to 0
+SYMBOLGEN:  Macro variable CRE8DATA_SUCCESS resolves to 0
+
+ERROR: ************************************************************
+ERROR- Path specified for data files (/this/path/does/not/exist/anywhere) is not valid.
+ERROR- Remember: PATH values in UNIX and LINUX are case sensitive.
+ERROR- ************************************************************
+NOTE: cre8data_success=0
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_unpack_path_validation",
+  "source_file": "createdataPG1v2_oda.sas",
+  "source_blob_sha": "1ffced77625c060f30e657d33f404eba99d9000b",
+  "source_commit": "73df2fc5147bc7c713743213c6428f2c5f905495",
+  "notes": "The %unpack macro (lines 20-143 of the source file) is reproduced verbatim (line-ending/whitespace normalized from the source's CRLF only; no logic changed). The source's own bottom-of-file call (%unpack(%superq(path),epg1v2.zip,epg1v2)) downloads a real course-data ZIP over the network and unpacks it, which needs outbound internet access and the real remote archive -- neither available in a sandboxed run. This bundle instead calls the same, unmodified macro with a path that does not exist, exercising the macro's own input-validation gate (lines 30-42): the exact ERROR-reporting path a learner hits if they run this script before creating their target directory."
+}
